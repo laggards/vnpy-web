@@ -1,0 +1,6 @@
+vnpy
+vnpy_ctastrategy
+
+fastapi
+uvicorn[standard]
+pydantic
